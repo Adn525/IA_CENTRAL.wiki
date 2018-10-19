@@ -2,8 +2,8 @@ Welcome to the IA_CENTRAL wiki!
 Experiment 1:
 Nomes move:                       Nomes Swap:                     Dos operadors:
 Seed   TempsHC     Beneficis            TempsHC     Beneficis               TempsHC:         Beneficis
-1234    3035       98658.18             449995      83573.89                
-4321    1287       87265.61             531126      79870.76                 
+1234    3035       98658.18             449995      83573.89                694854           127655.69
+4321    1287       87265.61             531126      79870.76                647584           111291.36  
 1024    3263       98757.12             605290      80532.47                 
 2048    2479       103474.60            728356      87689.75                   
 1994    2691       103906.36            677050      81745.71                     
