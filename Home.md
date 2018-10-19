@@ -1,13 +1,18 @@
 Welcome to the IA_CENTRAL wiki!
 Experiment 1:
-Nomes move:
-Seed   TempsHC     Beneficis  
-1234    1575       98658.18
-4321    812        87265.61
-1024    1897       98757.12
-2048    1520       103474.60
-1994    1091       103906.36
-2018    1582       89145.41
+Nomes move:                       Nomes Swap:
+Seed   TempsHC     Beneficis            TempsHC     Beneficis
+1234    3035       98658.18             449995      83573.89
+4321    1287       87265.61             531126      79870.76
+1024    3263       98757.12             605290      80532.47
+2048    2479       103474.60            728356      87689.75 
+1994    2691       103906.36            677050      81745.71
+2018    2582       89145.41             398330      77012.00
+754     2640       96165.29             570369      86166.49 
+5234    2184       80899.61             
+987     1065       78725.37             
+567     2939       92610.12             
 
- 
+Que esperavem i que hem obtingut?
+Esperavem que s'obtingués uns majors beneficis quan utilitzem els dos operadors conjuntament, tot i haver-hi un augment substancial en el temps d'execució.  
 
