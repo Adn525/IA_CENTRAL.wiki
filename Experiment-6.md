@@ -1,7 +1,7 @@
 Experiment 6:
 
 Proporcio Inicial:
-| Seed | CentralA | CentralB | CentralC | TiempoHC|TiempoSA| Beneficios |
+| Seed | CentralA | CentralB | CentralC | TiempoHC|TiempoSA | Beneficios|
 |------|----------|----------|----------|---------|---------|-----------|
 | 1234 | 5        | 10       | 24       | 797691  |         | 127655.69 |
 | 4321 | 5        | 10       | 25       | 975307  |         | 111291.36 |
