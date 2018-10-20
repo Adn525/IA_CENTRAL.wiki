@@ -13,6 +13,14 @@ Seed   TempsHC     Beneficis            TempsHC     Beneficis               Temp
 987     1065       78725.37             234249      75780.57                722278           106614.92    
 567     2939       92610.12             464018      76995.02                915511           117404.62
 
-Que esperavem i que hem obtingut?
-Esperavem que s'obtingués uns majors beneficis quan utilitzem els dos operadors conjuntament, tot i haver-hi un augment substancial en el temps d'execució.  
+Condiciones del experimento:
+En este primer experimento queríamos estudiar cual es el mejor conjunto de operadores para el problema designado. Como hemos explicado anteriormente, hemos planteado dos operadores diferentes. En este experimento hemos realizado diez pruebas diferentes con diferentes "seed" de generación de números aleatorios (que serán los mismos para el resto de experimentos). En cada una de estas pruebas hemos comprobado los beneficios obtenidos y el tiempo de ejecución del algoritmo Hill Climbing. Estas pruebas han sido realizadas para cada uno de los operadores por separado y para su utilización conjunta.
+
+Que esperábamos y que hemos obtenido?
+En este experimento esperábamos que se obtuvieran unos mayores beneficios (y también un mayor tiempo de ejecución) utilizando los dos operadores de manera conjunta. Por separado cada operador se encuentra con diferentes barreras que los hacen no muy buenos. El operador de swap, dada nuestra solución inicial y nuestro heurístico, es especialmente malo ya que el número de clientes asignados no varia. El operador de mover sí que va asignando a nuevos clientes, pero sus movimientos son limitados al no poder intercambiar de sitio a clientes. Como hemos visto en los resultados, se cumplen nuestras expectativas y la utilización conjunta de los operadores nos da unos beneficios mayores que su utilización por separado.
+
+Comparaciones:
+
+Comentarios adicionales:
+
 
