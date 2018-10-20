@@ -1,4 +1,16 @@
 Experiment 6:
 
 Proporcio Inicial:
-Seed:      TempsHC:      Beneficis:      TempsSA:
+
+| Seed | CentralA | CentralB | CentralC | TempsHC | TempsSA | Beneficis |
+|------|----------|----------|----------|---------|---------|-----------|
+| 1234 |          |          |          |         |         |           |
+| 4321 |          |          |          |         |         |           |
+| 1024 |          |          |          |         |         |           |
+| 2048 |          |          |          |         |         |           |
+| 1994 |          |          |          |         |         |           |
+| 2018 |          |          |          |         |         |           |
+| 754  |          |          |          |         |         |           |
+| 5234 |          |          |          |         |         |           |
+| 987  |          |          |          |         |         |           |
+| 567  |          |          |          |         |         |           |                                                 
